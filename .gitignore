@@ -1,0 +1,7 @@
+ # Ignore the 'data' directory
+data/
+__pycache__/
+.git/
+csv_file/
+checkpoints/
+.ipynb_checkpoints/
